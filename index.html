@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laura, eu te amo ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffd6e7, #ffeef5, #fff0f8);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 50px;
+      border-radius: 30px;
+      box-shadow: 0 10px 40px rgba(255, 105, 180, 0.3);
+      max-width: 800px;
+      position: relative;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      color: #ff4f87;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #ff78a5;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 1.3rem;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .heart {
+      font-size: 4rem;
+      color: #ff2e63;
+      animation: pulse 1.2s infinite;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 35px;
+      background: #ff4f87;
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(255, 79, 135, 0.4);
+    }
+
+    .button:hover {
+      background: #ff2e63;
+      transform: scale(1.08);
+    }
+
+    .floating-hearts {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .floating-hearts span {
+      position: absolute;
+      display: block;
+      color: rgba(255, 79, 135, 0.4);
+      font-size: 2rem;
+      animation: float 8s linear infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+      20% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="floating-hearts">
+      <span style="left:10%; animation-delay:0s;">❤️</span>
+      <span style="left:25%; animation-delay:2s;">💖</span>
+      <span style="left:45%; animation-delay:4s;">💕</span>
+      <span style="left:65%; animation-delay:1s;">💗</span>
+      <span style="left:85%; animation-delay:3s;">❤️</span>
+    </div>
+
+    <h1>Laura ❤️</h1>
+    <h2>Você é o amor da minha vida</h2>
+
+    <p>
+      Desde que você entrou na minha vida, tudo ficou mais bonito, mais leve e mais especial.  
+      Seu sorriso ilumina meus dias e seu carinho faz meu coração bater mais forte.  
+      Quero que você nunca esqueça o quanto eu te amo, Laura. 💕
+    </p>
+
+    <p>
+      Você é meu sonho mais lindo, minha felicidade e meu coração inteiro.  
+      Eu te amo mais do que palavras podem explicar
+      
+      <p>De seu futuro Namorado: Enzo❤️</p>
+      
+    </p>
+
+    <div class="heart">❤️</div>
+    <br><br>
+
+    <a href="#" class="button" onclick="alert('Laura, eu te amo infinitamente! ❤️')">
+      Clique aqui ❤️
+    </a>
+  </div>
+
+</body>
+</html>
